@@ -33,9 +33,9 @@
 
 <h1 align="center">Hi there! 👋, I'm Ang Yong 👨🏻‍💻</h1>
 
-<h3 align="center">A computing student from National University of Singapore </h3>
+<h3 align="center">A computing graduate from National University of Singapore </h3>
 
-- 🔭 I’m currently working as a software engineer at **Govtech**
+- 🔭 I’m currently working as a software engineer at **Tiktok**
 
 - 📫 How to reach me **chiaangyong@gmail.com**
 
@@ -138,8 +138,9 @@
 
 
 #### Work Experience
-![GovTech](https://img.shields.io/badge/GovTech-purple)
-![Shopee](https://img.shields.io/badge/Shopee-orange)
+![TikTok](https://img.shields.io/badge/TikTok-000000?logo=tiktok&logoColor=white)
+![GovTech](https://img.shields.io/badge/GovTech-663399)
+![Shopee](https://img.shields.io/badge/Shopee-EE4D2D?logo=shopee&logoColor=white)
 ![Agency for Science, Technology and Research](https://img.shields.io/badge/A*STAR-blue)
-![Schneider Electric](https://img.shields.io/badge/Schneider_Electric-green)
+![Schneider Electric](https://img.shields.io/badge/Schneider%20Electric-3DCD58?logo=schneiderelectric&logoColor=white)
 ![Hope Technik](https://img.shields.io/badge/Hope_Technik-FF0000)
