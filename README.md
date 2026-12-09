@@ -4,8 +4,8 @@
 
 <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph/?username=angyonghaseyo&bg_color=00000f&color=007bff&line=fac539&point=FFFFFF&hide_border=true">
-  <img alt="Ang Yong's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=angyonghaseyo&bg_color=ffffff&color=007bff&line=47a042&point=255322&hide_border=true">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=angyonghaseyo&bg_color=00000f&color=007bff&line=fac539&point=FFFFFF&hide_border=true">
+  <img alt="Ang Yong's Activity Graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=angyonghaseyo&bg_color=ffffff&color=007bff&line=47a042&point=255322&hide_border=true">
 </picture>
 </a>
 
@@ -14,19 +14,17 @@
 
 <a href="https://github.com/angyonghaseyo/github-stats">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/angyonghaseyo/github-stats/master/generated/overview.svg#gh-dark-mode-only">
-  <img alt="Ang Yong's github-stats" src="https://raw.githubusercontent.com/angyonghaseyo/github-stats/master/generated/overview.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/angyonghaseyo/github-stats/generated/overview.svg#gh-dark-mode-only">
+  <img alt="Ang Yong's github-stats" src="https://raw.githubusercontent.com/angyonghaseyo/github-stats/generated/overview.svg">
 </picture>
 </a>
 
 <a href="https://github.com/angyonghaseyo/github-stats">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/angyonghaseyo/github-stats/master/generated/languages.svg#gh-dark-mode-only">
-  <img alt="Ang Yong's github-stats" src="https://raw.githubusercontent.com/angyonghaseyo/github-stats/master/generated/languages.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/angyonghaseyo/github-stats/generated/languages.svg#gh-dark-mode-only">
+  <img alt="Ang Yong's github-stats" src="https://raw.githubusercontent.com/angyonghaseyo/github-stats/generated/languages.svg">
 </picture>
 </a>
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=angyonghaseyo&show_icons=true&locale=en&layout=compact&theme=dark" alt="Ang Yong" /></p>
 
 
 </div>
